@@ -1,0 +1,16 @@
+.btn-ice {
+    background-color: #a8dadc;
+    padding: 18px 45px;
+    color: #1d3557;
+    font-weight: 700;
+    font-size: 15px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(168, 218, 220, 0.4);
+    display: inline-block;
+}
+
+.btn-ice:hover {
+    background-color: #f1faee;
+    box-shadow: 0 8px 25px rgba(168, 218, 220, 0.6);
+   
+}
